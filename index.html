@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maicon Botelho - Desenvolvedor Full Stack</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header com navegação -->
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-container">
+          <div class="nav-logo">
+            <h2>Maicon Botelho</h2>
+          </div>
+
+          <!-- Menu desktop -->
+          <ul class="nav-menu">
+            <li><a href="#sobre" class="nav-link">Sobre mim</a></li>
+            <li><a href="#formacao" class="nav-link">Formação</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+            <li><a href="#contato" class="nav-link">Contato</a></li>
+          </ul>
+
+          <!-- Botão de tema -->
+          <div class="theme-controls">
+            <button id="theme-toggle" class="theme-btn" aria-label="Alternar tema">
+              <span class="theme-icon">🌙</span>
+            </button>
+          </div>
+
+          <!-- Menu mobile -->
+          <div class="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="#sobre" class="mobile-nav-link">Sobre mim</a></li>
+        <li><a href="#formacao" class="mobile-nav-link">Formação</a></li>
+        <li><a href="#portfolio" class="mobile-nav-link">Portfólio</a></li>
+        <li><a href="#contato" class="mobile-nav-link">Contato</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Seção Sobre mim -->
+      <section id="sobre" class="section hero-section">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">Olá, eu sou <span class="highlight">Maicon Botelho</span></h1>
+              <h2 class="hero-subtitle">Desenvolvedor Full Stack</h2>
+              <p class="hero-description">
+                Desenvolvedor full stack com atuação prática em frontend e backend. Experiência com Next.js, Django,
+                TypeScript, APIs REST e UI responsiva. Tenho entregue +20 funcionalidades em produção que melhoraram a
+                usabilidade, reduziram falhas operacionais e trouxeram mais autonomia para os usuários.
+              </p>
+
+              <div class="hero-info">
+                <div class="info-item"><strong>📍 Localização:</strong> Três Coroas/RS</div>
+                <div class="info-item"><strong>📧 Email:</strong> maicon.sbotelho@hotmail.com</div>
+                <div class="info-item"><strong>📱 Telefone:</strong> (51) 99598.6876</div>
+              </div>
+
+              <div class="hero-links">
+                <a href="https://maiconbotelho.com.br" target="_blank" class="btn btn-primary">Portfólio Online</a>
+                <a href="https://linkedin.com/in/maiconbotelho/" target="_blank" class="btn btn-secondary">LinkedIn</a>
+                <a href="https://github.com/maiconsbotelho" target="_blank" class="btn btn-secondary">GitHub</a>
+              </div>
+            </div>
+
+            <div class="hero-image">
+              <div class="profile-card">
+                <div class="profile-avatar">
+                  <span class="avatar-text">MB</span>
+                </div>
+                <h3>Maicon Botelho</h3>
+                <p>Desenvolvedor Full Stack</p>
+                <div class="profile-skills">
+                  <span class="skill-tag">JavaScript</span>
+                  <span class="skill-tag">TypeScript</span>
+                  <span class="skill-tag">React</span>
+                  <span class="skill-tag">Next.js</span>
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">Django</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="soft-skills">
+            <h3>Soft Skills</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <span class="skill-icon">🎯</span>
+                <span>Foco em resultados</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-icon">🤝</span>
+                <span>Trabalho em equipe</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-icon">💡</span>
+                <span>Resolução de problemas</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-icon">📚</span>
+                <span>Aprendizado contínuo</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-icon">⚡</span>
+                <span>Adaptabilidade</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-icon">🎨</span>
+                <span>Criatividade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Formação -->
+      <section id="formacao" class="section">
+        <div class="container">
+          <h2 class="section-title">Formação & Experiência</h2>
+
+          <!-- Experiência Profissional -->
+          <div class="subsection">
+            <h3 class="subsection-title">Experiência Profissional</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <h4>Suporte Técnico Junior</h4>
+                  <p class="company">Crisdulabs - Três Coroas/RS</p>
+                  <p class="period">Novembro 2024 - Atual</p>
+                  <ul class="responsibilities">
+                    <li>Atuo no suporte de sistemas internos e no desenvolvimento frontend com Next.js</li>
+                    <li>
+                      Desenvolvi do zero o sistema de agendamentos da empresa, substituindo o processo manual por uma
+                      plataforma web moderna
+                    </li>
+                    <li>
+                      Utilizei Next.js, TypeScript e Tailwind CSS no frontend, focando em usabilidade e autonomia do
+                      cliente
+                    </li>
+                    <li>Entregue +20 funcionalidades em produção que melhoraram a experiência do usuário</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formação Acadêmica -->
+          <div class="subsection">
+            <h3 class="subsection-title">Formação Acadêmica</h3>
+            <div class="education-grid">
+              <div class="education-item">
+                <h4>Análise e Desenvolvimento de Sistemas</h4>
+                <p class="institution">Centro Universitário Internacional UNINTER</p>
+                <p class="period">Em andamento</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cursos e Certificações -->
+          <div class="subsection">
+            <h3 class="subsection-title">Cursos e Certificações</h3>
+            <div class="courses-grid">
+              <div class="course-item">
+                <h4>Full Stack</h4>
+                <p class="provider">DevMidia</p>
+                <p class="hours">400 horas</p>
+              </div>
+              <div class="course-item">
+                <h4>React 19 e Next.js 15</h4>
+                <p class="provider">Udemy</p>
+                <p class="hours">83 horas</p>
+              </div>
+              <div class="course-item">
+                <h4>Javascript e TypeScript</h4>
+                <p class="provider">Udemy</p>
+                <p class="hours">146 horas</p>
+              </div>
+              <div class="course-item">
+                <h4>Python 3 e Django</h4>
+                <p class="provider">Udemy</p>
+                <p class="hours">141 horas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Portfólio -->
+      <section id="portfolio" class="section">
+        <div class="container">
+          <h2 class="section-title">Portfólio</h2>
+          <p class="section-description">
+            Alguns dos projetos que desenvolvi, demonstrando minhas habilidades em diferentes tecnologias.
+          </p>
+
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-image">
+                <div class="project-placeholder">
+                  <span class="project-icon">📅</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>Sistema de Agendamentos</h3>
+                <p>
+                  Plataforma web moderna desenvolvida para substituir processo manual de agendamentos. Construída com
+                  Next.js, TypeScript e Tailwind CSS.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">Next.js</span>
+                  <span class="tech-tag">TypeScript</span>
+                  <span class="tech-tag">Tailwind CSS</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="project-link">Ver Projeto</a>
+                  <a href="#" class="project-link">Código</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <div class="project-placeholder">
+                  <span class="project-icon">🌐</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>Portfólio Pessoal</h3>
+                <p>
+                  Site pessoal desenvolvido com HTML5, CSS3 e JavaScript puro, demonstrando habilidades em
+                  desenvolvimento frontend responsivo.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://maiconbotelho.com.br" target="_blank" class="project-link">Ver Projeto</a>
+                  <a href="https://github.com/maiconsbotelho" target="_blank" class="project-link">Código</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <div class="project-placeholder">
+                  <span class="project-icon">⚛️</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>Aplicação React</h3>
+                <p>
+                  Aplicação web interativa desenvolvida com React e TypeScript, implementando funcionalidades modernas e
+                  design responsivo.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">TypeScript</span>
+                  <span class="tech-tag">CSS Modules</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="project-link">Ver Projeto</a>
+                  <a href="#" class="project-link">Código</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <div class="project-placeholder">
+                  <span class="project-icon">🐍</span>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>API Django</h3>
+                <p>
+                  API REST desenvolvida com Django e Python, implementando autenticação, CRUD completo e documentação
+                  automática.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Django</span>
+                  <span class="tech-tag">REST API</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="project-link">Ver Projeto</a>
+                  <a href="#" class="project-link">Código</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Contato -->
+      <section id="contato" class="section">
+        <div class="container">
+          <h2 class="section-title">Entre em Contato</h2>
+          <p class="section-description">Interessado em trabalhar juntos? Envie uma mensagem e vamos conversar!</p>
+
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Informações de Contato</h3>
+              <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>maicon.sbotelho@hotmail.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📱</span>
+                <div>
+                  <strong>Telefone</strong>
+                  <p>(51) 99598.6876</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <strong>Localização</strong>
+                  <p>Três Coroas, Rio Grande do Sul</p>
+                </div>
+              </div>
+
+              <div class="social-links">
+                <a href="https://linkedin.com/in/maiconbotelho/" target="_blank" class="social-link">
+                  <span class="social-icon">💼</span>
+                  LinkedIn
+                </a>
+                <a href="https://github.com/maiconsbotelho" target="_blank" class="social-link">
+                  <span class="social-icon">💻</span>
+                  GitHub
+                </a>
+                <a href="https://maiconbotelho.com.br" target="_blank" class="social-link">
+                  <span class="social-icon">🌐</span>
+                  Portfólio
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-form-container">
+              <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                  <label for="name">Nome *</label>
+                  <input type="text" id="name" name="name" required />
+                  <span class="error-message" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required />
+                  <span class="error-message" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Mensagem *</label>
+                  <textarea id="message" name="message" rows="5" required></textarea>
+                  <span class="error-message" id="message-error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>&copy; 2025 Maicon Botelho. Todos os direitos reservados.</p>
+          <p>Desenvolvido com HTML5, CSS3 e JavaScript</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de Sucesso -->
+    <div id="success-modal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+          <div class="success-icon">✅</div>
+          <h3>Mensagem Enviada com Sucesso!</h3>
+          <p>Obrigado pelo contato. Retornarei em breve!</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
